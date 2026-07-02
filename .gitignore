@@ -1,0 +1,64 @@
+# --- Secrets and environment ---
+.env
+.env.local
+.env.*.local
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
+*.whl
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+
+# --- uv ---
+.uv/
+
+# --- Testing and coverage ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# --- Linting and type checking ---
+.ruff_cache/
+.mypy_cache/
+.pytype/
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# --- Editors (keep .cursor/mcp.json tracked) ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Docker local overrides ---
+docker-compose.override.yml
+
+# --- Local Things database copies (user data) ---
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "things3": {
+      "command": "docker",
+      "args": [
+        "compose",
+        "-f",
+        "${workspaceFolder}/docker-compose.yml",
+        "run",
+        "--rm",
+        "-T",
+        "things3-mcp"
+      ],
+      "envFile": "${workspaceFolder}/.env"
+    }
+  }
+}

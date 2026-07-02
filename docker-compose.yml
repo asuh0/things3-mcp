@@ -1,0 +1,14 @@
+services:
+  things3-mcp:
+    build: .
+    stdin_open: true
+    tty: true
+    env_file:
+      - .env
+    environment:
+      THINGS_DB_PATH: /data/things.sqlite
+      THINGS_URL_BRIDGE: http://host.docker.internal:9876
+    volumes:
+      - ${THINGS_DB_HOST_PATH}:/data/things.sqlite:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
